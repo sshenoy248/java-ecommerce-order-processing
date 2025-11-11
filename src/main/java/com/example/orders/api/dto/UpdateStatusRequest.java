@@ -1,0 +1,9 @@
+package com.example.orders.api.dto;
+
+import com.example.orders.domain.OrderStatus;
+import jakarta.validation.constraints.NotNull;
+
+public class UpdateStatusRequest {
+    @NotNull
+    public OrderStatus toStatus;
+}
